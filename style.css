@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(78, 154, 78);
+}
+
+header h1{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 10px;
+}
+
+.texto-paises{
+    background-color: rgb(220, 220, 220);
+    width: 60%;
+    margin: 0 auto;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+.texto-paises p{
+    text-align: center;
+    font-size: larger;
+    padding: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+table, td, th{
+    margin: 0 auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border: 1px solid;
+    border-collapse: collapse;
+}
+caption{
+    border: 1px solid;
+    border-collapse: collapse;
+    background-color: #179900;
+}
+td img{
+    width: 30%;
+}
+
+h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 10px;
+}
+
+.container-video{
+    
+}
